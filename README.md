@@ -1,2 +1,2 @@
 # vestra-template
-its is prepared using html and css
+it is prepared using html and css
